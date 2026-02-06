@@ -1,0 +1,82 @@
+{
+    "id": 1,
+    "url": "https://en.wikipedia.org/wiki/Computer_science",
+    "title": "Computer science",
+    "summary": "Computer science is the study of computation, information, and automation. Included broadly in the sciences, computer science spans theoretical disciplines (such as algorithms, theory of computation, and information theory) to applied disciplines (including the design and implementation of hardware and software). An expert in the field is known as a computer scientist. Algorithms and data structures are central to computer science. The theory of computation concerns abstract models of computation and general classes of problems that can be solved using them. The fields of cryptography and computer security involve studying the means for secure communication and preventing security vulnerabilities. Computer graphics and computational geometry address the generation of images. Programming language theory considers different ways to describe computational processes, and database theory concerns the management of repositories of data. Human–computer interaction investigates the interfaces through which humans and computers interact, and software engineering focuses on the design and principles behind developing software. Areas such as operating systems, networks and embedded systems investigate the principles and design behind complex systems. Computer architecture describes the construction of computer components and computer-operated equipment. Artificial intelligence and machine learning aim to synthesize goal-orientated processes such as problem-solving, decision-making, environmental adaptation, planning and learning found in humans and animals. Within artificial intelligence, computer vision aims to understand and process image and video data, while natural language processing aims to understand and process textual and linguistic data.",
+    "quiz": [
+        {
+            "question": "What is the study of computer science?",
+            "options": [
+                "The design and implementation of hardware and software",
+                "The study of computation, information, and automation",
+                "The management of repositories of data",
+                "The construction of computer components"
+            ],
+            "answer": "B",
+            "difficulty": "easy",
+            "explanation": "Computer science is the study of computation, information, and automation."
+        },
+        {
+            "question": "What is the name of the award generally recognized as the highest distinction in computer science?",
+            "options": [
+                "Turing Award",
+                "Grammy Award",
+                "Oscar Award",
+                "Nobel Prize"
+            ],
+            "answer": "A",
+            "difficulty": "medium",
+            "explanation": "The Turing Award is generally recognized as the highest distinction in computer science."
+        },
+        {
+            "question": "What is the fundamental concern of computer science?",
+            "options": [
+                "Determining what can and cannot be automated",
+                "Designing and implementing hardware and software",
+                "Managing repositories of data",
+                "Constructing computer components"
+            ],
+            "answer": "A",
+            "difficulty": "medium",
+            "explanation": "The fundamental concern of computer science is determining what can and cannot be automated."
+        },
+        {
+            "question": "What is the field of study that involves the generation of images?",
+            "options": [
+                "Computer graphics",
+                "Cryptography",
+                "Computer security",
+                "Database theory"
+            ],
+            "answer": "A",
+            "difficulty": "easy",
+            "explanation": "Computer graphics and computational geometry address the generation of images."
+        },
+        {
+            "question": "What is the name of the field of study that involves the understanding and processing of image and video data?",
+            "options": [
+                "Artificial intelligence",
+                "Machine learning",
+                "Computer vision",
+                "Natural language processing"
+            ],
+            "answer": "C",
+            "difficulty": "medium",
+            "explanation": "Within artificial intelligence, computer vision aims to understand and process image and video data."
+        }
+    ],
+    "related_topics": [
+        "Algorithms",
+        "Theory of computation",
+        "Information theory",
+        "Cryptography",
+        "Computer security",
+        "Human-computer interaction",
+        "Software engineering",
+        "Operating systems",
+        "Networks",
+        "Embedded systems",
+        "Artificial intelligence",
+        "Machine learning"
+    ]
+}

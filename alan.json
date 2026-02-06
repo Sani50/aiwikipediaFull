@@ -1,0 +1,76 @@
+{
+    "id": 2,
+    "url": "https://en.wikipedia.org/wiki/Alan_Turing",
+    "title": "Alan Turing",
+    "summary": "Born in London, Turing was raised in southern England. He graduated from King's College, Cambridge, and in 1938, earned a doctorate degree from Princeton University. During World War II, Turing worked for the Government Code and Cypher School at Bletchley Park, Britain's codebreaking centre that produced Ultra intelligence. He led Hut 8, the section responsible for German naval cryptanalysis. Turing devised techniques for speeding the breaking of German ciphers, including improvements to the pre-war Polish bomba method, an electromechanical machine that could find settings for the Enigma machine. He played a crucial role in cracking intercepted messages that enabled the Allies to defeat the Axis powers in the Battle of the Atlantic and other engagements. After the war, Turing worked at the National Physical Laboratory, where he designed the Automatic Computing Engine, one of the first designs for a stored-program computer. In 1948, Turing joined Max Newman's Computing Machine Laboratory at the University of Manchester, where he contributed to the development of early Manchester computers and became interested in mathematical biology. Turing wrote on the chemical basis of morphogenesis and predicted oscillating chemical reactions such as the Belousov–Zhabotinsky reaction, first observed in the 1960s. Despite these accomplishments, he was never fully recognised during his lifetime because much of his work was covered by the Official Secrets Act.",
+    "quiz": [
+        {
+            "question": "Where did Alan Turing earn his doctorate degree?",
+            "options": [
+                "Princeton University",
+                "King's College, Cambridge",
+                "University of Manchester",
+                "National Physical Laboratory"
+            ],
+            "answer": "A",
+            "difficulty": "easy",
+            "explanation": "According to the text, Alan Turing earned his doctorate degree from Princeton University in 1938."
+        },
+        {
+            "question": "What was the name of the machine that Alan Turing improved upon to speed up the breaking of German ciphers?",
+            "options": [
+                "Enigma machine",
+                "Automatic Computing Engine",
+                "Bomba machine",
+                "Colossus machine"
+            ],
+            "answer": "C",
+            "difficulty": "medium",
+            "explanation": "The text mentions that Alan Turing devised techniques for speeding the breaking of German ciphers, including improvements to the pre-war Polish bomba method."
+        },
+        {
+            "question": "What was the name of the law that retroactively pardoned men cautioned or convicted under historical legislation that outlawed homosexual acts?",
+            "options": [
+                "Alan Turing law",
+                "British Pardon Act",
+                "Homosexual Decriminalization Act",
+                "Computer Crimes Act"
+            ],
+            "answer": "A",
+            "difficulty": "hard",
+            "explanation": "The text mentions that the term 'Alan Turing law' is used informally to refer to a 2017 law in the UK that retroactively pardoned men cautioned or convicted under historical legislation that outlawed homosexual acts."
+        },
+        {
+            "question": "What was the name of the codebreaking centre where Alan Turing worked during World War II?",
+            "options": [
+                "Bletchley Park",
+                "National Physical Laboratory",
+                "Government Code and Cypher School",
+                "University of Manchester"
+            ],
+            "answer": "A",
+            "difficulty": "easy",
+            "explanation": "The text mentions that Alan Turing worked for the Government Code and Cypher School at Bletchley Park during World War II."
+        },
+        {
+            "question": "How did Alan Turing die?",
+            "options": [
+                "Cyanide poisoning",
+                "Hormone treatment",
+                "Prison sentence",
+                "Heart attack"
+            ],
+            "answer": "A",
+            "difficulty": "medium",
+            "explanation": "The text mentions that Alan Turing died on 7 June 1954, aged 41, from cyanide poisoning."
+        }
+    ],
+    "related_topics": [
+        "Computer Science",
+        "Mathematics",
+        "World War II",
+        "Codebreaking",
+        "Homosexuality and the Law",
+        "British History"
+    ]
+}
